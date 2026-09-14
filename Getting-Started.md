@@ -1,4 +1,4 @@
-﻿# Getting Started
+# Getting Started
 
 Get your first Velocity workflow running in under 5 minutes.
 
@@ -76,7 +76,7 @@ const result = await client.startWorkflow('hello-workflow', { name: 'World' });
 
 ### Install
 ```bash
-go get github.com/UnitBuilds-CC/velocity-workflow/server/sdk-go
+go get github.com/UnitBuilds-CC/V.E.L.O.C.I.T.Y.-WorkFlow/server/sdk-go
 ```
 
 ### Write a Client
@@ -85,7 +85,7 @@ package main
 
 import (
     "fmt"
-    sdk "github.com/UnitBuilds-CC/velocity-workflow/server/sdk-go"
+    sdk "github.com/UnitBuilds-CC/V.E.L.O.C.I.T.Y.-WorkFlow/server/sdk-go"
 )
 
 func main() {
@@ -168,11 +168,11 @@ See [Deployment Flavors](Deployment-Flavors) for detailed comparison.
 
 ## Next Steps
 
-- [Architecture](Architecture) â€” understand the slab memory model
-- [Security Hardening](Security-Hardening) â€” configure authentication
-- [SDK Guide](SDK-Guide) â€” all 7 SDKs with examples
-- [Production Deployment](Production-Deployment) â€” Docker and Kubernetes guides
-- [Migration Guide](Migration-Guide) â€” migrate from Temporal, Restate, or DBOS
+- [Architecture](Architecture) — understand the slab memory model
+- [Security Hardening](Security-Hardening) — configure authentication
+- [SDK Guide](SDK-Guide) — all 7 SDKs with examples
+- [Production Deployment](Production-Deployment) — Docker and Kubernetes guides
+- [Migration Guide](Migration-Guide) — migrate from Temporal, Restate, or DBOS
 
 ---
 

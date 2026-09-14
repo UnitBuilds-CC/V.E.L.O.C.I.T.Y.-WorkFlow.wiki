@@ -1,4 +1,4 @@
-﻿# SDK Guide
+# SDK Guide
 
 Velocity supports 7 language SDKs across multiple transport protocols. All SDKs share the same Rust core via FFI or gRPC.
 
@@ -93,12 +93,12 @@ const auth: VctpAuth = {
 
 ### Installation
 ```bash
-go get github.com/UnitBuilds-CC/velocity-workflow/server/sdk-go
+go get github.com/UnitBuilds-CC/V.E.L.O.C.I.T.Y.-WorkFlow/server/sdk-go
 ```
 
 ### Authentication
 ```go
-import sdk "github.com/UnitBuilds-CC/velocity-workflow/server/sdk-go"
+import sdk "github.com/UnitBuilds-CC/V.E.L.O.C.I.T.Y.-WorkFlow/server/sdk-go"
 
 // API key (static credentials)
 creds := sdk.NewAPIKeyStaticCredentials("your-api-key")
